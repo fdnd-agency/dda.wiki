@@ -21,16 +21,28 @@ Ontwerp en ontwikkel de nieuwe website voor de DDA, met focus op design en digit
 
 ## Studentenwerk
 
+**Sprint 9: The Web is for Everyone**  
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+|	Matthijs | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Branco | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Ravi | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Miel | [repository](https://github.com/miel775/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-ebku.onrender.com) 
+|	Anouar | [repository](https://github.com/Anouarab2/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-0839.onrender.com) 
+|	Stella | [repository](https://github.com/misspastelwitch/the-web-is-for-everyone-interactive-functionality) | [live site](https://dutchdigitalagencies-vacatures.onrender.com/) 
+
+
 **Sprint 8: Server-Side Rendering**  
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-|	Matthijs | [repository](...) | [live site](...) 
-|	Branco | [repository](...) | [live site](...) 
-|	Ravi | [repository](...) | [live site](...) 
-|	Miel | [repository](...) | [live site](...) 
-|	Anouar | [repository](...) | [live site](...) 
-|	Stella | [repository](...) | [live site](...) 
+|	Matthijs | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Branco | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Ravi | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Miel | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Anouar | ~~[repository](...)~~ | ~~[live site](...)~~ 
+|	Stella | ~~[repository](...)~~ | ~~[live site](...)~~ 
 
 **Sprint 5: Fix The Flow** 
 
